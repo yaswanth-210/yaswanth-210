@@ -45,16 +45,6 @@ Technologies I use or am learning:
 - ETL and data engineering
 - Backend development and cloud computing
 
-## 📊 GitHub Activity
-
-<div align="center">
-
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=yaswanth-210&show_icons=true&theme=tokyonight)
-
-![Contribution streak](https://streak-stats.demolab.com?user=yaswanth-210&theme=tokyonight)
-
-</div>
-
 ## 🌐 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-yaswanth--210-181717?style=for-the-badge&logo=github)](https://github.com/yaswanth-210)
