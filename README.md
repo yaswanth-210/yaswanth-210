@@ -38,6 +38,8 @@ Technologies I use or am learning:
 | [Event Management](https://github.com/yaswanth-210/event-management) | Application development |
 | [Odoo NMIT Hackathon 2026](https://github.com/yaswanth-210/odoo-nmit-hackathon-2026) | Hackathon project |
 
+[Browse all repositories by category →](./REPOSITORIES.md)
+
 ## 📚 Currently Learning
 
 - Advanced SQL and database design
