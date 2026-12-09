@@ -37,8 +37,6 @@ Technologies I use or am learning:
 | [Secure Offline Payment System](https://github.com/yaswanth-210/offlinepay) | Python, QR codes and SQLite |
 | [Event Management](https://github.com/yaswanth-210/event-management) | Application development |
 | [Odoo NMIT Hackathon 2026](https://github.com/yaswanth-210/odoo-nmit-hackathon-2026) | Hackathon project |
-| [SQL & DBMS Lab](https://github.com/yaswanth-210/yaswanth-DBMS) | Database fundamentals |
-| [Machine Learning Lab](https://github.com/yaswanth-210/MLA0103-LAB-Yaswanth) | Academic machine learning practice |
 
 ## 📚 Currently Learning
 
